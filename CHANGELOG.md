@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.2 — 2026-12-28
+
+- AiiDAlab 2026.1032 → 2026.1034 (automatic upstream update).
+
 ## 1.1.1 — 2026-11-09
 
 - AiiDAlab 2026.1031 → 2026.1032 (automatic upstream update).
